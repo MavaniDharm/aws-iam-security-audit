@@ -17,8 +17,8 @@
 
 | Field | Details |
 |-------|---------|
-| **Intern ID** | CIS258 |
-| **Full Name** | Shubham Akbari |
+| **Intern ID** | CIS259 |
+| **Full Name** | Mavani Dharm |
 | **No. of Weeks** | 1 |
 | **Project Name** | AWS IAM Security Audit |
 | **Project Scope** | Audit the IAM configuration of an AWS account using the IAM dashboard, the credential report, the users and policies views, IAM Access Analyzer and the Policy Simulator. Document the findings, fix them on a test user, and verify the fixes. |
@@ -306,6 +306,6 @@ The audit found missing MFA, direct administrator access and an unused active ac
 
 <div align="center">
 
-**Made by Shubham Akbari** | Intern ID: CIS258 | CodTech IT Solutions
+**Made by Mavani Dharm** | Intern ID: CIS259 | CodTech IT Solutions
 
 </div>
