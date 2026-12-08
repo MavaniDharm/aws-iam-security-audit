@@ -19,7 +19,7 @@
 |-------|---------|
 | **Intern ID** | CIS259 |
 | **Full Name** | Mavani Dharm |
-| **No. of Weeks** | 1 |
+| **No. of Weeks** | 4 |
 | **Project Name** | AWS IAM Security Audit |
 | **Project Scope** | Audit the IAM configuration of an AWS account using the IAM dashboard, the credential report, the users and policies views, IAM Access Analyzer and the Policy Simulator. Document the findings, fix them on a test user, and verify the fixes. |
 | **Internship** | Cloud Computing Internship, CodTech IT Solutions |
